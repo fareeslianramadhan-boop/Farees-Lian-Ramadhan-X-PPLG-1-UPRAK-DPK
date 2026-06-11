@@ -1,0 +1,268 @@
+*,html{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #fdfbf7;
+}
+.navbar{
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.bren{
+  padding: 10px 5px;
+  
+}
+.bren .res{
+  color: chocolate;
+  font-size: 30px;
+}
+
+.bren a{
+  text-decoration: none;
+  color: rgb(5, 5, 5);
+  margin: 10px;
+  font-size: 20px;
+}
+.navbar ul{
+  display: flex;
+  padding: 10px;
+  gap: 3rem;
+  align-items: center;
+  margin: 2px;
+}
+
+.navbar li{
+  list-style: none;
+  
+}
+.navbar a{
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  padding: 8px 0;
+  transition: all;
+  transition-duration: 300ms;
+  border-bottom: 1px solid rgb(255, 251, 251);
+}
+.navbar ul li a:hover{
+  color: rgb(238, 173, 75);
+  border-bottom: 1px solid rgb(255, 255, 255);
+
+}
+.menu-icons{
+  
+  font-size: 29px;
+  display: none;
+  align-items: center;
+}
+p{
+  padding-top: 5rem;
+}
+@media only screen and (max-width: 768px) {
+  .navbar{
+    flex-wrap: wrap;
+    position: fixed;
+    width: 100%;
+    top: 0;
+  }
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    
+  }
+  .navbar .hidden{
+    display: none;
+  }
+  .menu-icons{
+    display: flex;
+    align-items: center;
+  }
+  .navbar ul .hidden{
+    display: none;
+  }
+}
+.navbar ul li :last-of-type{
+  padding-bottom: 8px;
+}
+.halpertama h1{
+  padding: 30px;
+  margin: 60px;
+  justify-content: space-between;
+  display: flex;
+  height: 80px;
+}
+.halpertama h3{
+  color: #4A3525;
+  margin: 60px;
+  padding: 30px;
+  height: 30px;
+  font-size: 30px;
+}
+.halpertama img{
+  display: flex;
+  justify-content: center;
+  width: 900px;
+  border-radius: 40px;
+  margin: 100px 90px;
+  padding: 20px;
+  
+ 
+}
+
+.halkedua {
+  background-color: #4A3525;
+  justify-content: center;
+}
+.halkedua img{
+  justify-content: center;
+  width: 950px;
+  margin: 100px 370px 250px;
+  border-radius: 40px;
+}
+.halkedua ul{
+  padding: 20px;
+  display: flex;
+  margin: 40px;
+  list-style: none;
+  justify-content: space-between; 
+  padding: 70px;
+}
+.halkedua li a {
+  border-radius: 30px;
+  justify-items: center;
+  margin: 10px 50px ;
+  padding: 17px;
+  color: #fdfbf7;
+  list-style: none;
+  font-size: 60px;
+  text-decoration: none; 
+  transition: all;
+  transition-duration: 500ms;
+  border-bottom: 1px solid #4A3525;
+}
+.halkedua li a:hover{
+  color: rgb(238, 173, 75);
+  border-bottom: 1px solid #4A3525;
+}
+.halkedua h1{
+  
+  font-size: 70px;
+  display: flex;
+  margin: 20px 30px;
+  padding: 60px;
+  color: beige;
+  
+}
+.halketiga  .b{
+  color: #ff6f00;
+}
+
+.halketiga .tentang{
+  display: flex;
+  justify-items: center;
+  justify-content: center;
+  margin: 200px 20px;
+  font-size: x-large;
+  font-size: 50px;
+}
+.halketiga h1 span.tentang {
+  gap: 3rem;
+}
+.halketiga ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 5rem;
+  margin: 250px;
+  
+}
+.halketiga ul li h1{
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+.halketiga img{
+  width: 400px;
+  border-radius: 30px;
+  gap: 3rem;
+}
+.halketiga h1{
+  transition: all;
+  transition-duration: 500ms;
+  border-bottom: 1px solid #4A3525;
+}
+.halkeempat {
+  
+  justify-items: center;
+}
+.halkeempat h1 {
+  margin: 100px;
+  font-size: 50px;
+}
+.grid-container{
+  width: 600px;
+  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5rem;
+}
+.row-2{
+  grid-row: span 1;
+}
+.row-2 img{
+  border-radius: 7px;
+}
+
+.row-2 {
+  width: fit-content;
+  border-radius: 10px;
+}
+
+.kotak{ 
+  grid-column:span 1;
+  background-color: #4a372a;
+  border: solid 2px black;
+  padding: 3rem;
+}
+.col-2  {
+  width: fit-content;
+  border-radius: 10px;
+}
+.col-2 img{
+  border-radius: 7px;
+}
+.col-4 {
+  width: fit-content;
+  border-radius: 10px;
+}
+.col-4 img{
+  border-radius: 7px;
+}
+.col-5{
+  width: fit-content;
+  border-radius: 10px;
+}
+.col-5 img{
+  border-radius: 7px;
+}
+.penutup{
+  justify-items: center;
+  margin: 200px;
+}
+.COFFE{
+  color: #ff6f00;
+}
+.penutup{
+  margin: 400px;
+}
+.penutup p{
+  justify-items: center;
+  font-size: x-large;
+}
+
+
+
